@@ -1,0 +1,279 @@
+# Ability tuning. stage = evolution stage that unlocks it. cooldown/duration in seconds.
+# damage: damage dealt (or heal strength where relevant). range: blocks. power: amplifier / target count / speed*10.
+# Evolution stage multipliers (evolution.yml) are applied on top of these values.
+abilities:
+  flame_burst:
+    origin: ember
+    name: "&cFlame Burst"
+    description: "Unleash a cone of fire that burns enemies in front of you."
+    stage: 1
+    cooldown: 12
+    damage: 6.0
+    duration: 4
+    range: 7
+    power: 0
+    icon: BLAZE_POWDER
+  fire_dash:
+    origin: ember
+    name: "&6Fire Dash"
+    description: "Dash forward, scorching anyone you pass through."
+    stage: 2
+    cooldown: 18
+    damage: 4.0
+    duration: 0
+    range: 2.5
+    power: 16
+    icon: FIRE_CHARGE
+  inferno_nova:
+    origin: ember
+    name: "&4Inferno Nova"
+    description: "Detonate in a ring of flame, launching enemies away."
+    stage: 4
+    cooldown: 60
+    damage: 10.0
+    duration: 5
+    range: 8
+    power: 0
+    icon: MAGMA_CREAM
+  lightning_strike:
+    origin: volt
+    name: "&eLightning Strike"
+    description: "Call lightning on the target you are looking at."
+    stage: 1
+    cooldown: 14
+    damage: 7.0
+    duration: 0
+    range: 25
+    power: 0
+    icon: LIGHTNING_ROD
+  static_surge:
+    origin: volt
+    name: "&6Static Surge"
+    description: "Gain speed and chain electricity between nearby enemies."
+    stage: 2
+    cooldown: 22
+    damage: 5.0
+    duration: 6
+    range: 10
+    power: 3
+    icon: COPPER_INGOT
+  thunderstorm:
+    origin: volt
+    name: "&eThunderstorm"
+    description: "Summon a storm that strikes enemies around you."
+    stage: 4
+    cooldown: 75
+    damage: 6.0
+    duration: 8
+    range: 14
+    power: 0
+    icon: TRIDENT
+  shadow_step:
+    origin: void
+    name: "&5Shadow Step"
+    description: "Teleport a short distance."
+    stage: 1
+    cooldown: 20
+    damage: 0
+    duration: 0
+    range: 10
+    power: 0
+    icon: ENDER_PEARL
+  void_grasp:
+    origin: void
+    name: "&dVoid Grasp"
+    description: "Drag nearby enemies toward you and slow them."
+    stage: 2
+    cooldown: 25
+    damage: 3.0
+    duration: 3
+    range: 9
+    power: 0
+    icon: ENDER_EYE
+  event_horizon:
+    origin: void
+    name: "&8Event Horizon"
+    description: "Collapse space around you, darkening and crushing enemies."
+    stage: 4
+    cooldown: 70
+    damage: 3.0
+    duration: 6
+    range: 9
+    power: 0
+    icon: BLACK_DYE
+  ground_slam:
+    origin: titan
+    name: "&6Ground Slam"
+    description: "Smash the ground, damaging and launching nearby enemies."
+    stage: 1
+    cooldown: 14
+    damage: 7.0
+    duration: 0
+    range: 6
+    power: 0
+    icon: ANVIL
+  iron_skin:
+    origin: titan
+    name: "&7Iron Skin"
+    description: "Harden your body for big damage resistance, at the cost of speed."
+    stage: 2
+    cooldown: 30
+    damage: 0
+    duration: 8
+    range: 0
+    power: 1
+    icon: IRON_CHESTPLATE
+  colossus:
+    origin: titan
+    name: "&cColossus"
+    description: "Become a towering force: strength, absorption and resistance."
+    stage: 4
+    cooldown: 80
+    damage: 0
+    duration: 10
+    range: 0
+    power: 1
+    icon: NETHERITE_CHESTPLATE
+  gust_leap:
+    origin: zephyr
+    name: "&bGust Leap"
+    description: "Launch yourself into the air."
+    stage: 1
+    cooldown: 10
+    damage: 0
+    duration: 3
+    range: 0
+    power: 12
+    icon: FEATHER
+  cyclone:
+    origin: zephyr
+    name: "&3Cyclone"
+    description: "Blast enemies away and lift them briefly off the ground."
+    stage: 2
+    cooldown: 20
+    damage: 3.0
+    duration: 1
+    range: 7
+    power: 0
+    icon: PHANTOM_MEMBRANE
+  tailwind:
+    origin: zephyr
+    name: "&fTailwind"
+    description: "Gain speed, jump height and slow falling."
+    stage: 4
+    cooldown: 60
+    damage: 0
+    duration: 12
+    range: 0
+    power: 2
+    icon: ELYTRA
+  tidal_wave:
+    origin: tide
+    name: "&9Tidal Wave"
+    description: "Send a wave forward that damages and pushes enemies."
+    stage: 1
+    cooldown: 13
+    damage: 6.0
+    duration: 0
+    range: 12
+    power: 0
+    icon: NAUTILUS_SHELL
+  aqua_renewal:
+    origin: tide
+    name: "&bAqua Renewal"
+    description: "Heal, regenerate and extinguish flames."
+    stage: 2
+    cooldown: 28
+    damage: 0
+    duration: 6
+    range: 0
+    power: 1
+    icon: WATER_BUCKET
+  maelstrom:
+    origin: tide
+    name: "&1Maelstrom"
+    description: "Spin nearby enemies into a whirlpool that damages them."
+    stage: 4
+    cooldown: 70
+    damage: 3.0
+    duration: 6
+    range: 9
+    power: 0
+    icon: PRISMARINE_SHARD
+  thorn_burst:
+    origin: bloom
+    name: "&aThorn Burst"
+    description: "Thorns erupt around you, poisoning enemies."
+    stage: 1
+    cooldown: 12
+    damage: 5.0
+    duration: 4
+    range: 6
+    power: 0
+    icon: SWEET_BERRIES
+  regrowth:
+    origin: bloom
+    name: "&2Regrowth"
+    description: "Regenerate health and gain absorption."
+    stage: 2
+    cooldown: 28
+    damage: 0
+    duration: 8
+    range: 0
+    power: 1
+    icon: GLOW_BERRIES
+  verdant_prison:
+    origin: bloom
+    name: "&2Verdant Prison"
+    description: "Roots entangle nearby enemies, holding them in place."
+    stage: 4
+    cooldown: 70
+    damage: 2.0
+    duration: 5
+    range: 8
+    power: 0
+    icon: VINE
+  solar_flare:
+    origin: radiant
+    name: "&eSolar Flare"
+    description: "Blind and burn enemies. Undead take extra damage."
+    stage: 1
+    cooldown: 14
+    damage: 6.0
+    duration: 3
+    range: 8
+    power: 0
+    icon: GLOWSTONE_DUST
+  healing_light:
+    origin: radiant
+    name: "&fHealing Light"
+    description: "Heal, regenerate and purge harmful effects."
+    stage: 2
+    cooldown: 26
+    damage: 0
+    duration: 6
+    range: 0
+    power: 1
+    icon: GOLDEN_APPLE
+  daybreak:
+    origin: radiant
+    name: "&6Daybreak"
+    description: "A wave of dawn reveals and scorches enemies, speeding you up."
+    stage: 4
+    cooldown: 70
+    damage: 8.0
+    duration: 8
+    range: 12
+    power: 0
+    icon: SUNFLOWER
+  eclipse:
+    origin: "*"
+    name: "&5&lECLIPSE"
+    description: "The ultimate awakening. Darkness engulfs your enemies while you grow stronger."
+    stage: 5
+    cooldown: 300
+    damage: 6.0
+    duration: 12
+    range: 14
+    power: 1
+    icon: NETHER_STAR

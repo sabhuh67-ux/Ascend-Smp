@@ -1,0 +1,21 @@
+# Daily missions. Each player gets 'personal-count' missions picked deterministically from the pool each day.
+# The whole server shares one server mission; everyone who contributed >= min-contribution is rewarded.
+# types: KILL_HOSTILE, KILL_PLAYER, MINE, USE_ABILITY, FISH, PLAY_MINUTES, DISCOVER
+# MINE 'materials' supports exact names or '*_SUFFIX' wildcards. Player-placed blocks never count.
+settings:
+  personal-count: 3
+personal:
+  - {id: hunter, type: KILL_HOSTILE, amount: 25, reward: 60, description: "Defeat {amount} hostile mobs"}
+  - {id: slayer, type: KILL_HOSTILE, amount: 50, reward: 110, description: "Defeat {amount} hostile mobs"}
+  - {id: miner, type: MINE, amount: 8, reward: 70, materials: ["*_ORE", "ANCIENT_DEBRIS"], description: "Mine {amount} ores"}
+  - {id: quarry, type: MINE, amount: 64, reward: 50, materials: ["STONE", "DEEPSLATE", "COBBLESTONE"], description: "Mine {amount} stone blocks"}
+  - {id: lumberjack, type: MINE, amount: 32, reward: 50, materials: ["*_LOG"], description: "Chop {amount} logs"}
+  - {id: caster, type: USE_ABILITY, amount: 10, reward: 60, description: "Use your Origin abilities {amount} times"}
+  - {id: angler, type: FISH, amount: 8, reward: 60, description: "Catch {amount} fish"}
+  - {id: duelist, type: KILL_PLAYER, amount: 2, reward: 120, description: "Defeat {amount} players"}
+  - {id: patient, type: PLAY_MINUTES, amount: 30, reward: 50, description: "Play for {amount} minutes"}
+  - {id: explorer, type: DISCOVER, amount: 1, reward: 100, description: "Discover {amount} special location"}
+server:
+  - {id: horde, type: KILL_HOSTILE, amount: 500, reward: 120, min-contribution: 10, description: "Together, defeat {amount} hostile mobs"}
+  - {id: deepdig, type: MINE, amount: 150, reward: 120, min-contribution: 5, materials: ["*_ORE", "ANCIENT_DEBRIS"], description: "Together, mine {amount} ores"}
+  - {id: abilityfest, type: USE_ABILITY, amount: 300, reward: 100, min-contribution: 5, description: "Together, use abilities {amount} times"}

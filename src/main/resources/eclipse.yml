@@ -1,0 +1,42 @@
+# ECLIPSE - the hidden ultimate ability.
+# Steps: Mythic stage, missions, locations, boss, challenge, fragments, altar, final trial.
+# Locations and the altar must be placed by an admin:  /ascend setlocation <id>   /ascend setaltar
+enabled: true
+reveal-stage: 5          # the Eclipse tab is a hidden '???' until this stage (or until unlocked)
+requirements:
+  mythic-stage: 5
+  missions: 30
+  locations-required: 5
+  fragments-required: 4
+  altar-cost: 5000
+  boss:
+    entity: WITHER
+    display: "&5The Withered King"
+    credit-radius: 48
+  challenge:
+    display: "Unbroken"
+    kill-streak: 150     # hostile mobs killed without dying
+locations:
+  ashen_crater:   {display: "Ashen Crater",   configured: false, world: world, x: 0, y: 64, z: 0, radius: 12}
+  storm_spire:    {display: "Storm Spire",    configured: false, world: world, x: 0, y: 64, z: 0, radius: 12}
+  hollow_depths:  {display: "Hollow Depths",  configured: false, world: world, x: 0, y: 64, z: 0, radius: 12}
+  verdant_heart:  {display: "Verdant Heart",  configured: false, world: world, x: 0, y: 64, z: 0, radius: 12}
+  sunken_temple:  {display: "Sunken Temple",  configured: false, world: world, x: 0, y: 64, z: 0, radius: 12}
+fragments:
+  tidal:    {display: "&bTidal Fragment",    entity: ELDER_GUARDIAN, chance: 1.0}
+  hollow:   {display: "&8Hollow Fragment",   entity: WARDEN,         chance: 1.0}
+  draconic: {display: "&5Draconic Fragment", entity: ENDER_DRAGON,   chance: 1.0}
+  crimson:  {display: "&cCrimson Fragment",  entity: RAVAGER,        chance: 0.08}
+altar:
+  configured: false
+  world: world
+  x: 0
+  y: 64
+  z: 0
+trial:
+  radius: 20
+  time-limit-seconds: 420
+  waves:
+    - "ZOMBIE:8,SKELETON:6"
+    - "VINDICATOR:6,WITHER_SKELETON:3"
+    - "RAVAGER:1,WITHER_SKELETON:6,PIGLIN_BRUTE:3"

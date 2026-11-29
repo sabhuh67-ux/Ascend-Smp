@@ -1,0 +1,41 @@
+name: AscendSMP
+main: com.ascend.smp.AscendSMP
+version: '${project.version}'
+api-version: '26.3'
+authors: [ASCEND]
+description: Origin-based ability progression SMP plugin.
+prefix: ASCEND SMP
+load: POSTWORLD
+commands:
+  ascend:
+    description: ASCEND SMP main command
+    usage: /<command> [help|menu|hud]
+    aliases: [asc]
+permissions:
+  ascend.use:
+    default: true
+  ascend.ability.use:
+    default: true
+  ascend.admin:
+    default: op
+    children:
+      ascend.admin.reload: true
+      ascend.admin.givecore: true
+      ascend.admin.setorigin: true
+      ascend.admin.essence: true
+      ascend.admin.evolution: true
+      ascend.admin.unlock: true
+      ascend.admin.reset: true
+      ascend.admin.stats: true
+      ascend.admin.debug: true
+      ascend.admin.setup: true
+  ascend.admin.reload: {default: op}
+  ascend.admin.givecore: {default: op}
+  ascend.admin.setorigin: {default: op}
+  ascend.admin.essence: {default: op}
+  ascend.admin.evolution: {default: op}
+  ascend.admin.unlock: {default: op}
+  ascend.admin.reset: {default: op}
+  ascend.admin.stats: {default: op}
+  ascend.admin.debug: {default: op}
+  ascend.admin.setup: {default: op}

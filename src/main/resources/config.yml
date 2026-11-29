@@ -1,0 +1,77 @@
+# ASCEND SMP - main configuration
+storage:
+  type: sqlite            # only sqlite is implemented
+  file: data.db
+  autosave-minutes: 3
+  backup:
+    enabled: true
+    interval-hours: 12
+    keep: 10              # newest backups kept in plugins/AscendSMP/backups
+
+origin:
+  assignment-mode: RANDOM # RANDOM = assigned on first join | CHOOSE = player picks from a menu on first join
+  allowed: [ember, volt, void, titan, zephyr, tide, bloom, radiant]
+
+core:
+  slot: 0                 # hotbar slot (0-8) the Origin Core lives in
+
+mission-reset:
+  timezone: UTC           # daily missions reset at midnight in this timezone
+
+combat:
+  duration-seconds: 10
+  block-gui: true         # full progression GUI unavailable while tagged
+  block-progression: true # evolving / selecting abilities blocked while tagged
+  punish-logout: false    # kill players who log out while tagged
+
+abilities:
+  enabled: true
+  allow-pvp-damage: true  # ability damage may hit other players
+  disabled-worlds: []
+  global-delay-ms: 300    # minimum delay between any two activations
+
+hud:
+  scoreboard: true        # sidebar: essence / missions (updated on change only)
+  bossbar: held           # held = shown while holding the Core | off
+  actionbar: true         # ability + cooldown while holding the Core (changes only)
+
+leaderboards:
+  size: 10
+  cache-seconds: 60
+
+essence:
+  no-reward-spawn-reasons: [SPAWNER, SPAWNER_EGG, TRIAL_SPAWNER, DISPENSE_EGG]
+  sources:
+    mob-kill:
+      amount: 3
+      daily-cap: 600
+    pvp-kill:
+      amount: 40
+      daily-cap: 400
+      victim-cooldown-seconds: 900
+    ore:
+      daily-cap: 300
+      values:
+        COAL_ORE: 1
+        DEEPSLATE_COAL_ORE: 1
+        COPPER_ORE: 1
+        DEEPSLATE_COPPER_ORE: 1
+        IRON_ORE: 2
+        DEEPSLATE_IRON_ORE: 2
+        GOLD_ORE: 3
+        DEEPSLATE_GOLD_ORE: 3
+        REDSTONE_ORE: 2
+        DEEPSLATE_REDSTONE_ORE: 2
+        LAPIS_ORE: 3
+        DEEPSLATE_LAPIS_ORE: 3
+        DIAMOND_ORE: 10
+        DEEPSLATE_DIAMOND_ORE: 10
+        EMERALD_ORE: 8
+        DEEPSLATE_EMERALD_ORE: 8
+        NETHER_QUARTZ_ORE: 1
+        NETHER_GOLD_ORE: 1
+        ANCIENT_DEBRIS: 25
+    playtime:
+      amount: 10
+      interval-minutes: 10
+      daily-cap: 200

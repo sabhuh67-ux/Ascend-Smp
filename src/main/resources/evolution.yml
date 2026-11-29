@@ -1,0 +1,64 @@
+# Five evolution stages. Stage 1 is the starting stage.
+# cost = Essence spent on evolving. missions / mob-kills / player-kills = lifetime totals required.
+# Multipliers apply to ALL abilities from that stage on. Abilities unlock via 'stage' in abilities.yml.
+broadcast-from-stage: 4
+stages:
+  1:
+    name: "Dormant"
+    cooldown-reduction: 0.0
+    damage-multiplier: 1.0
+    duration-multiplier: 1.0
+    essence-multiplier: 1.0
+    perks: ["Your Origin's first ability"]
+  2:
+    name: "Awakened"
+    cost: 400
+    missions: 3
+    mob-kills: 50
+    player-kills: 0
+    cooldown-reduction: 0.05
+    damage-multiplier: 1.10
+    duration-multiplier: 1.0
+    essence-multiplier: 1.05
+    reward-essence: 50
+    reward-commands: []
+    perks: ["Unlocks your second ability", "-5% cooldowns", "+10% ability damage", "+5% Essence gain"]
+  3:
+    name: "Ascended"
+    cost: 1200
+    missions: 10
+    mob-kills: 200
+    player-kills: 3
+    cooldown-reduction: 0.12
+    damage-multiplier: 1.20
+    duration-multiplier: 1.15
+    essence-multiplier: 1.10
+    reward-essence: 150
+    reward-commands: []
+    perks: ["-12% cooldowns", "+20% ability damage", "+15% effect duration", "+10% Essence gain"]
+  4:
+    name: "Transcendent"
+    cost: 3500
+    missions: 20
+    mob-kills: 600
+    player-kills: 10
+    cooldown-reduction: 0.20
+    damage-multiplier: 1.30
+    duration-multiplier: 1.30
+    essence-multiplier: 1.15
+    reward-essence: 400
+    reward-commands: []
+    perks: ["Unlocks your ultimate Origin ability", "-20% cooldowns", "+30% ability damage", "+30% effect duration"]
+  5:
+    name: "Mythic"
+    cost: 9000
+    missions: 30
+    mob-kills: 1500
+    player-kills: 25
+    cooldown-reduction: 0.30
+    damage-multiplier: 1.40
+    duration-multiplier: 1.40
+    essence-multiplier: 1.25
+    reward-essence: 1000
+    reward-commands: []
+    perks: ["Mythic mastery: -30% cooldowns", "+40% ability damage", "Something stirs in the void..."]

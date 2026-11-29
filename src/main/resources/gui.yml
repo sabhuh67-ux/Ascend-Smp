@@ -1,0 +1,15 @@
+# Progression GUI appearance (5 rows). Colors use & codes.
+title: "&5&lASCEND SMP &8» &d{tab}"
+fill-empty: true
+fillers:
+  base: BLACK_STAINED_GLASS_PANE
+  accent: PURPLE_STAINED_GLASS_PANE
+  selected: MAGENTA_STAINED_GLASS_PANE
+header-material: NETHER_STAR
+tabs:
+  OVERVIEW:  {name: "Overview",  material: NETHER_STAR,       slot: 1}
+  ABILITIES: {name: "Abilities", material: BLAZE_ROD,         slot: 2}
+  EVOLUTION: {name: "Evolution", material: EXPERIENCE_BOTTLE, slot: 3}
+  MISSIONS:  {name: "Missions",  material: BOOK,              slot: 4}
+  ECLIPSE:   {name: "Eclipse",   material: ENDER_EYE,         slot: 5}
+  STATS:     {name: "Stats",     material: COMPARATOR,        slot: 6}

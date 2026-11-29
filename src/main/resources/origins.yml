@@ -1,0 +1,92 @@
+# Each origin: display name, color, Core item material, strengths/weaknesses and passive damage rules.
+# immune: damage causes the origin ignores.  vulnerable: damage cause -> multiplier.
+# custom-model-data > 0 lets a resource pack give the Core a unique model.
+origins:
+  ember:
+    display: "Ember"
+    color: "&c"
+    material: FIRE_CHARGE
+    custom-model-data: 0
+    theme: "Fire"
+    tagline: "Burn bright, burn fast."
+    strengths: ["Strong burst damage", "Immune to fire and lava"]
+    weaknesses: ["Takes extra drowning damage"]
+    immune: [FIRE, FIRE_TICK, LAVA, HOT_FLOOR]
+    vulnerable: {DROWNING: 1.5}
+  volt:
+    display: "Volt"
+    color: "&e"
+    material: LIGHTNING_ROD
+    custom-model-data: 0
+    theme: "Lightning"
+    tagline: "Strike before they see it."
+    strengths: ["Long-range strikes", "Immune to lightning"]
+    weaknesses: ["Takes extra projectile damage"]
+    immune: [LIGHTNING]
+    vulnerable: {PROJECTILE: 1.15}
+  void:
+    display: "Void"
+    color: "&5"
+    material: ENDER_EYE
+    custom-model-data: 0
+    theme: "Darkness"
+    tagline: "Master the shadows, bend reality."
+    strengths: ["Mobility and crowd control", "Immune to wither"]
+    weaknesses: ["Takes extra magic damage"]
+    immune: [WITHER]
+    vulnerable: {MAGIC: 1.25}
+  titan:
+    display: "Titan"
+    color: "&6"
+    material: NETHERITE_INGOT
+    custom-model-data: 0
+    theme: "Strength"
+    tagline: "Immovable. Unbreakable."
+    strengths: ["Durable and heavy-hitting", "Immune to contact damage"]
+    weaknesses: ["Takes extra magic damage", "Low mobility"]
+    immune: [CONTACT]
+    vulnerable: {MAGIC: 1.3}
+  zephyr:
+    display: "Zephyr"
+    color: "&b"
+    material: FEATHER
+    custom-model-data: 0
+    theme: "Wind"
+    tagline: "Be everywhere and nowhere."
+    strengths: ["Superb mobility", "No fall or wall-impact damage"]
+    weaknesses: ["Takes extra explosion damage"]
+    immune: [FALL, FLY_INTO_WALL]
+    vulnerable: {BLOCK_EXPLOSION: 1.3, ENTITY_EXPLOSION: 1.3}
+  tide:
+    display: "Tide"
+    color: "&9"
+    material: HEART_OF_THE_SEA
+    custom-model-data: 0
+    theme: "Water"
+    tagline: "Calm until the wave breaks."
+    strengths: ["Sustain and pushback", "Cannot drown"]
+    weaknesses: ["Takes extra lightning damage"]
+    immune: [DROWNING]
+    vulnerable: {LIGHTNING: 1.5}
+  bloom:
+    display: "Bloom"
+    color: "&a"
+    material: SPORE_BLOSSOM
+    custom-model-data: 0
+    theme: "Nature"
+    tagline: "Growth never stops."
+    strengths: ["Healing and area control", "Immune to poison"]
+    weaknesses: ["Takes extra fire damage"]
+    immune: [POISON, CONTACT]
+    vulnerable: {FIRE: 1.4, FIRE_TICK: 1.4, LAVA: 1.4}
+  radiant:
+    display: "Radiant"
+    color: "&f"
+    material: GLOWSTONE_DUST
+    custom-model-data: 0
+    theme: "Light"
+    tagline: "Let there be light."
+    strengths: ["Purges debuffs", "Strong against the undead"]
+    weaknesses: ["Takes extra thorns damage"]
+    immune: [WITHER]
+    vulnerable: {THORNS: 1.5}
